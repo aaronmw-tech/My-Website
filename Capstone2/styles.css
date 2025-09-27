@@ -1,0 +1,14 @@
+body{
+   backdrop-filter:blur(4px);
+}
+
+.card-body{
+   background-image: url(./pexels-syed-hasan-mehdi-270838-815880.jpg)
+}
+
+.bg-body-tertiary{
+   background-image: url(./pexels-syed-hasan-mehdi-270838-815880.jpg)
+   
+}
+
+
